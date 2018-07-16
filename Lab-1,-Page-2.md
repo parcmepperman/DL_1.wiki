@@ -1,0 +1,3 @@
+# The Results:
+When printing the results I wanted to exercise the while loop in TensorFlow, this was so I could see it work in the code and also trace the process through debugging to get a better understanding of how TensorFlow operates its loop statements. The print lines are the basic matrices I created, then to see the difference between fill and constant I made two scalars (z & r). 
+![](https://github.com/parcmepperman/DL_1/blob/master/Screen%20Shot%202018-07-16%20at%203.21.40%20PM.png)
